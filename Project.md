@@ -11,7 +11,9 @@ relations  with other users: Sellers create their products and Customer buy the 
 relations with domain objects:
 relations with other domain objects:
 ### User Roles:   
-Seller, Customer, Admin   
+Seller, Customer, Admin  
+### Admin   
+Username: admin, Password: admin 
 ###  high level description  
 1. Our Project realized an online shop, which sales plates. 
 2. Our website includes three roles totally, which are admin, seller and customer.
