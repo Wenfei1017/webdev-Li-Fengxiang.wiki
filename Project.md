@@ -5,7 +5,8 @@ We added 6 products in advance and as a seller you can add as many as products y
 
 ### problem statement：
 Have you ever find you need an online shop to buy your favorite plates without driving out? Or have you ever want to sell your plates which are really awesome? Our project created an online shop website which only sells plates! if you want to search some plates, come here and register, you'll find all the plates you like. 
-domain objects
+domain objects:
+User, Seller, Admin (Create, Update, Read, Delete)
 ### potential human users
 All the users who want to buy plates, and all the users who want to sell plates online.
 ### goals  
@@ -16,7 +17,12 @@ relations with other domain objects:
 ### User Roles:   
 Seller, Customer, Admin  
 ### Admin   
-Username: admin, Password: admin 
+Username: admin1, Password: admin1 
+### User
+Username: iii1, password: iii1
+### Seller
+Username: uuuu, Password: uuuu
+(we didn't create any product here, you can create any by yourself if you like!)
 ###  high level description  
 1. Our Project realized an online shop, which sales plates. 
 2. Our website includes three roles totally, which are admin, seller and customer.
