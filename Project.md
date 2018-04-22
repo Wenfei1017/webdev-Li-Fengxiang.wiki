@@ -1,5 +1,8 @@
 Welcome to the webdev-Li-Fengxiang wiki!
 
+Prior to login a different account, please make sure you choose the right user type in the top left corner.
+We added 6 products in advance and as a seller you can add as many as products you want. as a customer, you can buy any product you like. If the image can not show, please refresh the page.
+
 ### problem statement：
 Have you ever find you need an online shop to buy your favorite plates without driving out? Or have you ever want to sell your plates which are really awesome? Our project created an online shop website which only sells plates! if you want to search some plates, come here and register, you'll find all the plates you like. 
 domain objects
